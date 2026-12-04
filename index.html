@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>From Ingredients to Plate: Our Campus Culinary Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600;1,9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body id="top">
+  <div class="micro-nav">
+    <div class="container micro-nav-inner">
+      <a class="monogram" href="#top" aria-label="Group 4 Culinary — back to top">
+        <span class="monogram-mark">G4</span>
+        <span class="monogram-dot" aria-hidden="true">&bull;</span>
+        <span class="monogram-text">Culinary</span>
+      </a>
+      <button id="meet-team-btn" class="btn-nav" type="button">Meet the Team</button>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="hero-copy">
+        <div class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          Campus Culinary Portfolio &bull; Group 4
+        </div>
+        <h1>From <em>Ingredients</em> to <em>Plate</em>: Our Campus Culinary Journey</h1>
+        <p class="hero-intro">
+          A chronological collection of seven dishes crafted, prepped, and plated by our student
+          culinary team on campus. Slide through each dish to see the finished plate, raw
+          ingredients, and the team behind the stove.
+        </p>
+
+        <ul class="quick-stats" aria-label="Portfolio at a glance">
+          <li>
+            <strong data-stat="dishes">7</strong>
+            <span>Signature Dishes</span>
+          </li>
+          <li>
+            <strong data-stat="categories">3</strong>
+            <span>Course Categories</span>
+          </li>
+          <li>
+            <strong>Group 4</strong>
+            <span>Culinary Team</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="hero-featured" aria-label="Featured creations">
+        <div class="featured-collage">
+          <figure class="collage-card collage-card--back" role="button" tabindex="0"
+            data-dish="Thai Cuisine Chicken Skewers" aria-label="Open Thai Cuisine Chicken Skewers story">
+            <img src="images/chicken-skewers-finished.jpg" alt="Thai chicken skewers finished plate" loading="lazy" />
+            <figcaption class="collage-caption">Thai Chicken Skewers</figcaption>
+          </figure>
+
+          <figure class="collage-card collage-card--mid" role="button" tabindex="0"
+            data-dish="Croque Madame w/Mornay Sauce" aria-label="Open Croque Madame story">
+            <img src="images/croque-madame-finished.jpg" alt="Croque Madame finished plate" loading="lazy" />
+            <figcaption class="collage-caption">Croque Madame</figcaption>
+          </figure>
+
+          <figure class="collage-card collage-card--front" role="button" tabindex="0" data-dish="Charlie Chan Pasta"
+            aria-label="Open Charlie Chan Pasta story">
+            <span class="featured-tag">Featured Creation</span>
+            <img src="images/pasta-finished.jpg" alt="Charlie Chan Pasta finished plate" loading="lazy" />
+            <figcaption class="collage-caption">Charlie Chan Pasta</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div id="filter-sentinel" aria-hidden="true"></div>
+  <div id="filter-dock" class="filter-dock">
+    <div class="container">
+      <nav class="filter-bar" aria-label="Filter dishes by category">
+        <button class="filter-pill is-active" type="button" data-category="All" aria-pressed="true">
+          All <span class="filter-count" data-count="All">7</span>
+        </button>
+        <button class="filter-pill" type="button" data-category="Mains" aria-pressed="false">
+          Mains <span class="filter-count" data-count="Mains">4</span>
+        </button>
+        <button class="filter-pill" type="button" data-category="Starters" aria-pressed="false">
+          Starters <span class="filter-count" data-count="Starters">1</span>
+        </button>
+        <button class="filter-pill" type="button" data-category="Snacks & Desserts" aria-pressed="false">
+          Snacks &amp; Desserts <span class="filter-count" data-count="Snacks & Desserts">2</span>
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <main class="container main-content">
+    <section aria-label="Dish Showcase">
+      <div id="dish-grid" class="dish-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Campus Culinary Showcase &bull; Documenting our kitchen milestones from Sep 2 onward.</p>
+    </div>
+  </footer>
+
+  <!-- Full Story & Photos Modal -->
+  <div id="story-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog" tabindex="-1">
+      <button id="modal-close-btn" class="modal-close" type="button" aria-label="Close dish story modal">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <!-- Hero: framed finished product photo + editorial panel -->
+      <div class="modal-hero">
+        <div class="modal-hero-figure">
+          <div id="modal-hero-media" class="modal-hero-media" role="button" tabindex="0"
+            aria-label="Open finished dish photo"></div>
+          <span id="modal-hero-seal" class="modal-hero-seal" aria-hidden="true"></span>
+        </div>
+
+        <div class="modal-hero-panel">
+          <p class="modal-kicker">Group 4 &middot; Culinary Journal</p>
+
+          <div class="modal-meta">
+            <span id="modal-category" class="category-tag"></span>
+            <span id="modal-date" class="modal-date-badge"></span>
+            <span class="modal-photo-count">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="6" width="18" height="14" rx="2"></rect>
+                <circle cx="12" cy="13" r="3.4"></circle>
+                <path d="M8 6l1.5-2h5L16 6"></path>
+              </svg>
+              3 Photos
+            </span>
+          </div>
+
+          <h2 id="modal-title" class="modal-title"></h2>
+          <p id="modal-teaser" class="modal-teaser"></p>
+
+          <div class="modal-hero-actions">
+            <button id="modal-toggle-btn" class="btn-details" type="button" aria-expanded="false"
+              aria-controls="modal-details">
+              <span class="btn-details-label">Explore the Full Story &amp; Photos</span>
+              <svg class="btn-details-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none"
+                stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+
+            <button id="modal-gallery-btn" class="btn-gallery" type="button">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                <circle cx="8.5" cy="9.5" r="1.6"></circle>
+                <polyline points="21 16 15.5 10.5 5 21"></polyline>
+              </svg>
+              View Gallery
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Collapsible full details -->
+      <div id="modal-details" class="modal-details">
+        <div class="modal-details-inner">
+          <section class="modal-bts" aria-label="Behind the scenes photos">
+            <h3 class="modal-section-title">Behind the Scenes</h3>
+            <div id="modal-bts" class="modal-bts-grid"></div>
+          </section>
+
+          <div class="modal-body">
+            <div class="modal-story">
+              <h3>Preparation &amp; Culinary Story</h3>
+              <p id="modal-description"></p>
+            </div>
+
+            <aside class="modal-ingredients">
+              <h3>Key Ingredients</h3>
+              <ul id="modal-ingredients-list" class="ingredients-list"></ul>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Meet the Team Modal -->
+  <div id="team-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="team-modal-title" hidden>
+    <div class="modal-dialog team-dialog" tabindex="-1">
+      <button id="team-modal-close" class="modal-close" type="button" aria-label="Close team dialog">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="team-header">
+        <p class="modal-kicker">Group 4 &middot; Culinary Journal</p>
+        <h2 id="team-modal-title" class="modal-title">Meet the Team</h2>
+        <p class="team-intro">
+          The student cooks, prep crew, and platers behind our seven campus dishes &mdash; from the
+          first batch of chocolate chip cookies to the closing plates of the semester.
+        </p>
+      </div>
+
+      <div id="team-grid" class="team-grid"></div>
+    </div>
+  </div>
+
+  <!-- Full-screen Photo Lightbox Carousel -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close photo viewer">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+
+    <button id="lightbox-prev" class="lightbox-btn lightbox-btn--prev" type="button" aria-label="Previous photo">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="15 18 9 12 15 6"></polyline>
+      </svg>
+    </button>
+
+    <button id="lightbox-next" class="lightbox-btn lightbox-btn--next" type="button" aria-label="Next photo">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+    </button>
+
+    <figure class="lightbox-stage">
+      <div class="lightbox-viewport">
+        <div id="lightbox-track" class="lightbox-track"></div>
+      </div>
+      <figcaption id="lightbox-caption" class="lightbox-caption"></figcaption>
+      <div id="lightbox-dots" class="lightbox-dots"></div>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
