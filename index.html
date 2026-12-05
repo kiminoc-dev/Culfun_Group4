@@ -4,16 +4,148 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    if (
+      location.protocol === "http:" &&
+      !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)
+    ) {
+      location.replace(
+        "https://" + location.host + location.pathname + location.search + location.hash
+      );
+    }
+  </script>
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
   <title>From Ingredients to Plate: Our Campus Culinary Journey</title>
+  <meta
+    name="description"
+    content="From ingredients to plate: browse seven campus-crafted dishes by Group 4, featuring finished plates, raw ingredients, and behind-the-scenes photos from our student culinary journey." />
+  <meta name="author" content="Group 4 Culinary Team" />
+  <meta name="theme-color" content="#170f0a" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="From Ingredients to Plate: Our Campus Culinary Journey" />
+  <meta
+    property="og:description"
+    content="Browse seven campus-crafted dishes by Group 4 — finished plates, raw ingredients, and behind-the-scenes photos from our student culinary journey." />
+  <meta property="og:image" content="images/chicken-skewers-finished.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="From Ingredients to Plate: Our Campus Culinary Journey" />
+  <meta
+    name="twitter:description"
+    content="Browse seven campus-crafted dishes by Group 4 — finished plates, raw ingredients, and behind-the-scenes photos from our student culinary journey." />
+  <meta name="twitter:image" content="images/chicken-skewers-finished.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600;1,9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <noscript>
+    <style>
+      #page-skeleton {
+        display: none !important;
+      }
+    </style>
+  </noscript>
 </head>
 
 <body id="top">
+  <div id="page-skeleton" class="skeleton-screen" role="status" aria-live="polite" aria-label="Loading the culinary showcase">
+    <div class="skeleton-inner" aria-hidden="true">
+      <div class="skeleton-nav">
+        <span class="skel skel-mark"></span>
+        <span class="skel skel-navpill"></span>
+      </div>
+
+      <div class="skeleton-hero">
+        <div class="skeleton-hero-copy">
+          <span class="skel skel-eyebrow"></span>
+          <span class="skel skel-title"></span>
+          <span class="skel skel-title skel-title--short"></span>
+          <span class="skel skel-line"></span>
+          <span class="skel skel-line skel-line--short"></span>
+          <div class="skeleton-stats">
+            <span class="skel skel-stat"></span>
+            <span class="skel skel-stat"></span>
+            <span class="skel skel-stat"></span>
+          </div>
+        </div>
+        <div class="skeleton-media">
+          <span class="skel skel-photo"></span>
+        </div>
+      </div>
+
+      <div class="skeleton-filters">
+        <span class="skel skel-pill"></span>
+        <span class="skel skel-pill"></span>
+        <span class="skel skel-pill"></span>
+        <span class="skel skel-pill"></span>
+      </div>
+
+      <div class="skeleton-grid">
+        <div class="skeleton-card">
+          <span class="skel skel-card-media"></span>
+          <div class="skeleton-card-body">
+            <span class="skel skel-tag"></span>
+            <span class="skel skel-card-title"></span>
+            <span class="skel skel-text"></span>
+            <span class="skel skel-text skel-text--short"></span>
+            <span class="skel skel-button"></span>
+          </div>
+        </div>
+        <div class="skeleton-card">
+          <span class="skel skel-card-media"></span>
+          <div class="skeleton-card-body">
+            <span class="skel skel-tag"></span>
+            <span class="skel skel-card-title"></span>
+            <span class="skel skel-text"></span>
+            <span class="skel skel-text skel-text--short"></span>
+            <span class="skel skel-button"></span>
+          </div>
+        </div>
+        <div class="skeleton-card">
+          <span class="skel skel-card-media"></span>
+          <div class="skeleton-card-body">
+            <span class="skel skel-tag"></span>
+            <span class="skel skel-card-title"></span>
+            <span class="skel skel-text"></span>
+            <span class="skel skel-text skel-text--short"></span>
+            <span class="skel skel-button"></span>
+          </div>
+        </div>
+        <div class="skeleton-card">
+          <span class="skel skel-card-media"></span>
+          <div class="skeleton-card-body">
+            <span class="skel skel-tag"></span>
+            <span class="skel skel-card-title"></span>
+            <span class="skel skel-text"></span>
+            <span class="skel skel-text skel-text--short"></span>
+            <span class="skel skel-button"></span>
+          </div>
+        </div>
+        <div class="skeleton-card">
+          <span class="skel skel-card-media"></span>
+          <div class="skeleton-card-body">
+            <span class="skel skel-tag"></span>
+            <span class="skel skel-card-title"></span>
+            <span class="skel skel-text"></span>
+            <span class="skel skel-text skel-text--short"></span>
+            <span class="skel skel-button"></span>
+          </div>
+        </div>
+        <div class="skeleton-card">
+          <span class="skel skel-card-media"></span>
+          <div class="skeleton-card-body">
+            <span class="skel skel-tag"></span>
+            <span class="skel skel-card-title"></span>
+            <span class="skel skel-text"></span>
+            <span class="skel skel-text skel-text--short"></span>
+            <span class="skel skel-button"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div class="micro-nav">
     <div class="container micro-nav-inner">
       <a class="monogram" href="#top" aria-label="Group 4 Culinary — back to top">

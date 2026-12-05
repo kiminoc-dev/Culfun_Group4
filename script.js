@@ -838,3 +838,29 @@ document.addEventListener("keydown", (event) => {
 updateFilterCounts();
 updateHeroStats();
 renderDishes(activeCategory);
+
+/* ============================================================================
+ * Dismiss Loading Skeleton
+ * ============================================================================ */
+const pageSkeletonEl = document.getElementById("page-skeleton");
+const skeletonStartTime = performance.now();
+
+function dismissPageSkeleton() {
+  if (!pageSkeletonEl || pageSkeletonEl.classList.contains("is-done")) return;
+
+  const elapsed = performance.now() - skeletonStartTime;
+  const delay = Math.max(0, 450 - elapsed);
+
+  window.setTimeout(() => {
+    pageSkeletonEl.classList.add("is-done");
+    window.setTimeout(() => pageSkeletonEl.remove(), 600);
+  }, delay);
+}
+
+if (document.readyState === "complete") {
+  dismissPageSkeleton();
+} else {
+  window.addEventListener("load", dismissPageSkeleton, { once: true });
+}
+
+window.setTimeout(dismissPageSkeleton, 4000);
