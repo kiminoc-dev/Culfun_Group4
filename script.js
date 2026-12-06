@@ -15,15 +15,17 @@ const dishesData = [
     date: "Sep 2",
     category: "Snacks & Desserts",
     storyDescription:
-      "Our very first campus kitchen session kicked off with classic, golden-edged chocolate chip cookies. Focusing on creaming butter and brown sugar properly gave the batch a chewy center and crisp rim—setting a warm, collaborative tone for the rest of the semester.",
+      "Our very first culfun kitchen session kicked off with classic, golden-edged chocolate chip cookies. Focusing on creaming butter and brown sugar properly gave the batch a chewy center and crisp rim—setting a warm, collaborative tone for the rest of the semester.",
     ingredientsList: [
-      "All-purpose flour",
-      "Unsalted butter (softened)",
-      "Brown sugar & white granulated sugar",
-      "Large eggs",
+      "Unsalted butter",
+      "Granulated white sugar",
+      "Brown sugar (dark or light)",
+      "Eggs",
       "Vanilla extract",
-      "Baking soda & pinch of salt",
-      "Semi-sweet chocolate chips"
+      "All-purpose flour",
+      "Baking soda",
+      "Salt",
+      "Chocolate chips or chunks"
     ],
     photos: {
       finished: "images/cookies-finished.jpg",
@@ -39,11 +41,14 @@ const dishesData = [
     storyDescription:
       "A creamy, chilled avocado dessert and shake inspired by classic Filipino merienda treats. Ripe avocados were scooped and blended with milk and a touch of sweetness, then chilled for a velvety texture that refreshed the whole kitchen crew.",
     ingredientsList: [
-      "Ripe avocados",
-      "Condensed milk",
-      "Evaporated or fresh whole milk",
-      "Crushed ice",
-      "Optional chia seeds or jelly pearls"
+      "Egg",
+      "Avocado",
+      "Salt & pepper",
+      "Lime or lemon",
+      "Chili flakes",
+      "Vinegar",
+      "Bread",
+      "Garlic"
     ],
     photos: {
       finished: "images/avocado-finished.jpg",
@@ -58,11 +63,13 @@ const dishesData = [
     storyDescription:
       "Prepared as the opening course for our mid-term plated service, this pairing balanced crisp, bite-sized appetizers with a comforting, aromatic soup. Precision knife cuts for the aromatics and timing both elements hot to the pass were our biggest takeaways.",
     ingredientsList: [
-      "Fresh seasonal vegetables & herbs",
-      "Homemade chicken or vegetable stock",
-      "Aromatics (onion, garlic, celery)",
-      "Toasted bread / crostini base",
-      "Olive oil, butter, salt & cracked black pepper"
+      "Corn",
+      "Butter",
+      "Flour",
+      "Garlic",
+      "Cream",
+      "Chili powder",
+      "Salt and pepper"
     ],
     photos: {
       finished: "images/appetizer-soup-finished.jpg",
@@ -71,18 +78,44 @@ const dishesData = [
     }
   },
   {
-    title: "Croque Madame w/Mornay Sauce",
+    title: "Loaded Potato Bites",
     date: "Oct 7",
+    category: "Starters",
+    storyDescription:
+      "Crisp, golden potato rounds loaded with diced ham, melted cheese, and fresh green onions, served with a velvety sweet potato purée and a bright roasted-pepper drizzle. Slicing the potatoes evenly and baking them until tender-crisp kept each bite balanced between creamy, savory, and smoky notes.",
+    ingredientsList: [
+      "Oil",
+      "Cheese",
+      "Potato",
+      "Ham",
+      "Onion leaves",
+      "Butter"
+    ],
+    photos: {
+      finished: "images/appetizer-potato-finished.jpg",
+      ingredients: "images/appetizer-potato-ingredients.jpg",
+      team: "images/appetizer-potato-team.jpg"
+    }
+  },
+  {
+    title: "Croque Madame w/Mornay Sauce",
+    date: "Oct 14",
     category: "Mains",
     storyDescription:
       "A French bistro classic built with toasted brioche, savory ham, melted Gruyère, creamy Béchamel sauce, and crowned with a sunny-side-up egg. Mastering a lump-free Béchamel and achieving a golden, bubbly gratinated crust made this a standout main.",
     ingredientsList: [
-      "Thick-sliced brioche or country bread",
-      "Smoked ham slices",
-      "Grated Gruyère or Swiss cheese",
-      "Butter, flour & warm milk (for Béchamel)",
-      "Dijon mustard & pinch of nutmeg",
-      "Fresh eggs (fried sunny-side up)"
+      "4 slices white bread",
+      "4 slices ham",
+      "120 g cheese (Gruyère, Emmental, or Cheddar)",
+      "2 eggs",
+      "20 g butter",
+      "For the béchamel sauce:",
+      "20 g butter",
+      "20 g flour",
+      "250 ml milk",
+      "A pinch of nutmeg",
+      "Salt",
+      "Black pepper"
     ],
     photos: {
       finished: "images/croque-madame-finished.jpg",
@@ -92,7 +125,7 @@ const dishesData = [
   },
   {
     title: "Thai Cuisine Chicken Skewers",
-    date: "Special",
+    date: "Nov 4",
     category: "Mains",
     storyDescription:
       "Tender marinated chicken pieces threaded onto skewers and seared until smoky and caramelized. Balancing savory, sweet, and citrus notes in the marinade kept the meat juicy while delivering charred, flavorful edges.",
@@ -111,16 +144,26 @@ const dishesData = [
   },
   {
     title: "Crispy Fish Fillet Sandwich(Cream Dory)",
-    date: "Special",
+    date: "Nov 11",
     category: "Mains",
     storyDescription:
       "Delicate white fish fillets seasoned and pan-seared to a crisp, golden exterior while keeping the inside flaky and moist. Finished with a bright lemon-butter herb drizzle that highlighted the freshness of the fish.",
     ingredientsList: [
-      "Fresh white fish fillets (cream dory or tilapia)",
-      "All-purpose flour & cornstarch",
-      "Unsalted butter & olive oil",
-      "Fresh lemon juice & zest",
-      "Garlic, parsley, salt & white pepper"
+      "Cream dory fish",
+      "Flour",
+      "Paprika",
+      "Garlic powder",
+      "Onion powder",
+      "Baking powder",
+      "Baking soda",
+      "Bun bread",
+      "Pickles",
+      "Mayonnaise",
+      "Lemon",
+      "Red onion",
+      "White sugar",
+      "Salt",
+      "Pepper"
     ],
     photos: {
       finished: "images/fish-fillet-finished.jpg",
@@ -130,17 +173,29 @@ const dishesData = [
   },
   {
     title: "Charlie Chan Pasta",
-    date: "Special",
+    date: "Nov 18",
     category: "Mains",
     storyDescription:
       "Al dente pasta tossed in a rich, glossy sauce emulsified with starchy pasta water, sautéed garlic, and fresh herbs. Plating the pasta with height and a generous finish of grated Parmesan brought our special menu to a satisfying close.",
     ingredientsList: [
-      "Spaghetti or penne pasta",
-      "Extra-virgin olive oil & butter",
-      "Crushed tomatoes or cream base",
-      "Garlic, shallots & fresh basil",
-      "Grated Parmesan cheese",
-      "Salt & freshly cracked black pepper"
+      "Bread",
+      "Butter",
+      "Garlic",
+      "Onion",
+      "Pepper",
+      "Lemon",
+      "Chicken",
+      "Pasta",
+      "Soy sauce",
+      "Oyster sauce",
+      "Cornstarch",
+      "Char siu sauce",
+      "Peanut butter",
+      "Pasta water",
+      "Sugar",
+      "Chili paste",
+      "Sesame oil",
+      "Mushrooms"
     ],
     photos: {
       finished: "images/pasta-finished.jpg",
