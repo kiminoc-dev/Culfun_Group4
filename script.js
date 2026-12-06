@@ -13,7 +13,7 @@ const dishesData = [
   {
     title: "Chocolate Chip Cookies",
     date: "Sep 2",
-    category: "Snacks & Desserts",
+    category: "Dessert",
     storyDescription:
       "Our very first culfun kitchen session kicked off with classic, golden-edged chocolate chip cookies. Focusing on creaming butter and brown sugar properly gave the batch a chewy center and crisp rim—setting a warm, collaborative tone for the rest of the semester.",
     ingredientsList: [
@@ -37,7 +37,7 @@ const dishesData = [
   {
     title: "Poached Egg (with avocado toast)",
     date: "Sep 30",
-    category: "Snacks & Desserts",
+    category: "Main Course",
     storyDescription:
       "A creamy, chilled avocado dessert and shake inspired by classic Filipino merienda treats. Ripe avocados were scooped and blended with milk and a touch of sweetness, then chilled for a velvety texture that refreshed the whole kitchen crew.",
     ingredientsList: [
@@ -59,7 +59,7 @@ const dishesData = [
   {
     title: "Creamy Corn Soup",
     date: "Oct 7",
-    category: "Starters",
+    category: "Soup",
     storyDescription:
       "Prepared as the opening course for our mid-term plated service, this pairing balanced crisp, bite-sized appetizers with a comforting, aromatic soup. Precision knife cuts for the aromatics and timing both elements hot to the pass were our biggest takeaways.",
     ingredientsList: [
@@ -80,7 +80,7 @@ const dishesData = [
   {
     title: "Loaded Potato Bites",
     date: "Oct 7",
-    category: "Starters",
+    category: "Appetizers",
     storyDescription:
       "Crisp, golden potato rounds loaded with diced ham, melted cheese, and fresh green onions, served with a velvety sweet potato purée and a bright roasted-pepper drizzle. Slicing the potatoes evenly and baking them until tender-crisp kept each bite balanced between creamy, savory, and smoky notes.",
     ingredientsList: [
@@ -100,7 +100,7 @@ const dishesData = [
   {
     title: "Croque Madame w/Mornay Sauce",
     date: "Oct 14",
-    category: "Mains",
+    category: "Main Course",
     storyDescription:
       "A French bistro classic built with toasted brioche, savory ham, melted Gruyère, creamy Béchamel sauce, and crowned with a sunny-side-up egg. Mastering a lump-free Béchamel and achieving a golden, bubbly gratinated crust made this a standout main.",
     ingredientsList: [
@@ -126,7 +126,7 @@ const dishesData = [
   {
     title: "Thai Cuisine Chicken Skewers",
     date: "Nov 4",
-    category: "Mains",
+    category: "Main Course",
     storyDescription:
       "Tender marinated chicken pieces threaded onto skewers and seared until smoky and caramelized. Balancing savory, sweet, and citrus notes in the marinade kept the meat juicy while delivering charred, flavorful edges.",
     ingredientsList: [
@@ -145,7 +145,7 @@ const dishesData = [
   {
     title: "Crispy Fish Fillet Sandwich(Cream Dory)",
     date: "Nov 11",
-    category: "Mains",
+    category: "Main Course",
     storyDescription:
       "Delicate white fish fillets seasoned and pan-seared to a crisp, golden exterior while keeping the inside flaky and moist. Finished with a bright lemon-butter herb drizzle that highlighted the freshness of the fish.",
     ingredientsList: [
@@ -174,7 +174,7 @@ const dishesData = [
   {
     title: "Charlie Chan Pasta",
     date: "Nov 18",
-    category: "Mains",
+    category: "Main Course",
     storyDescription:
       "Al dente pasta tossed in a rich, glossy sauce emulsified with starchy pasta water, sautéed garlic, and fresh herbs. Plating the pasta with height and a generous finish of grated Parmesan brought our special menu to a satisfying close.",
     ingredientsList: [
@@ -479,18 +479,13 @@ function renderDishes(category) {
  * Filter Pill Interactions & Dynamic Counts
  * ============================================================================ */
 function updateFilterCounts() {
-  const counts = {
-    All: dishesData.length,
-    Mains: dishesData.filter((d) => d.category === "Mains").length,
-    Starters: dishesData.filter((d) => d.category === "Starters").length,
-    "Snacks & Desserts": dishesData.filter((d) => d.category === "Snacks & Desserts").length
-  };
-
   document.querySelectorAll("[data-count]").forEach((badge) => {
     const key = badge.getAttribute("data-count");
-    if (key in counts) {
-      badge.textContent = counts[key];
-    }
+    const count =
+      key === "All"
+        ? dishesData.length
+        : dishesData.filter((dish) => dish.category === key).length;
+    badge.textContent = count;
   });
 }
 
